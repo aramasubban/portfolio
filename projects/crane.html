@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=7">
+<link rel="stylesheet" href="../styles.css?v=9">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -50,7 +50,7 @@
   <div class="cs-bar"><a href="../index.html#work">← All work</a><span class="ix">05 / 07</span></div>
   <h1 class="cs-title">Phone-Controlled Crane</h1>
   <div class="cs-intro">
-    <p class="cs-lede">&ldquo;The Lifting Line&rdquo;: a toy tower crane that spins 360°, drops an electromagnet on a spool, and runs from a phone. Built with a team of four for ME 444 at Purdue.</p>
+    <p class="cs-lede">&ldquo;The Lifting Line&rdquo; is a toy tower crane we built as a team of four for ME 444 at Purdue. It spins 360&deg;, lowers an electromagnet on a spool and runs off your phone.</p>
     <dl class="cs-spec"><div><dt>Role</dt><dd>Electronics integration &amp; payload design</dd></div><div><dt>Team</dt><dd>4 people, ME 444</dd></div><div><dt>When</dt><dd>Fall 2025</dd></div><div><dt>Budget</dt><dd>Under $70 to build; est. $50 retail</dd></div><div><dt>Focus</dt><dd>Fitting a working crane into a 10-inch box</dd></div></dl>
   </div>
     <div class="cs-row cs-hero">
@@ -61,23 +61,13 @@
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>01</span><h2>The idea</h2></div>
-    <div class="cs-ch-b"><p>The brief was to design and build a working action toy that fits in a 10&Prime; &times; 10&Prime; box
-        for under $70. We&rsquo;re all car people, so we took inspiration from the magnet cranes in
-        demolition yards that pick cars up, and from the tower cranes all over West Lafayette. The
-        result is a crane you drive from your phone: spin the arm, drop the magnet, grab something
-        metal, and put it somewhere else. It&rsquo;s aimed at kids around five to eight.</p></div>
+    <div class="cs-ch-b"><p>We had to design and build a working action toy that fits in a 10&Prime; &times; 10&Prime; box for under $70. We&rsquo;re all car people, so we got the idea from the magnet cranes in demolition yards that pick up cars, and from all the tower cranes around West Lafayette. You control it from your phone. You spin the arm, drop the magnet, grab something metal and move it somewhere else. It&rsquo;s meant for kids around five to eight.</p></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>02</span><h2>How it works</h2></div>
-    <div class="cs-ch-b"><p>Real cranes are much taller than they are wide, which doesn&rsquo;t fit in a 10-inch box. So we
-        made the tower telescope: two sections of different diameters, with the top one sliding inside
-        the bottom, so it stores at 10 inches and extends to about 15 for play.</p>
-      <p>A bearing on top of the tower carries the cab, and a stepper motor turns it through a rigid
-        shaft for full 360° rotation at around 20 rpm. A DC motor drives a spool that lowers and raises
-        an electromagnet to grab and drop metal objects, all controlled from a phone. We modeled it all in Creo and 3D printed every part in
-        PLA, splitting big parts into smaller bolted pieces so one bad print didn&rsquo;t mean reprinting
-        everything.</p></div>
+    <div class="cs-ch-b"><p>Real cranes are way taller than they are wide, which doesn&rsquo;t work in a 10-inch box. So we made the tower telescope. It&rsquo;s two sections of different diameters, and the top one slides inside the bottom, so it packs down to 10 inches and extends to about 15.</p>
+      <p>A bearing on top of the tower holds the cab, and a stepper motor turns it through a rigid shaft for full 360&deg; rotation at about 20 rpm. A DC motor drives a spool that lowers and raises the electromagnet to pick up and drop metal things. We modeled everything in Creo and 3D printed every part in PLA. We split big parts into smaller bolted pieces so one bad print didn&rsquo;t mean reprinting everything.</p></div>
   </section>
 
   <section class="cs-band">
@@ -88,24 +78,14 @@
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>03</span><h2>My part</h2></div>
-    <div class="cs-ch-b"><p>I owned all of the electronics integration: getting the ESP32, the TMC2209 stepper driver,
-        the DRV8833 motor driver and the electromagnet working together, packaging it all inside the
-        cab, and wiring it to the Blynk app so the whole crane runs from a phone.</p>
-      <p>I also designed the payload end at the top of the crane: the spool and hoist that raise and
-        lower the electromagnet, and the holder that fastens the magnet to the line, sized so it
-        could reliably pick up and drop the load.</p></div>
+    <div class="cs-ch-b"><p>I owned all the electronics integration. I got the ESP32, the TMC2209 stepper driver, the DRV8833 motor driver and the electromagnet working together, packed it all inside the cab, and hooked it up to the Blynk app so the whole crane runs from a phone.</p>
+      <p>I also designed the payload end at the top of the crane. That&rsquo;s the spool and hoist that raise and lower the electromagnet, and the holder that attaches the magnet to the line, sized so it could reliably pick up and drop the load.</p></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>04</span><h2>Iterations &amp; demo day</h2></div>
-    <div class="cs-ch-b"><p>We went through <strong>three iterations</strong> of the assembly. The slewing connector
-        didn&rsquo;t fit because the motor shaft was thicker than its spec sheet said, and print failures
-        broke a few final parts. We added tolerance to every press-fit part and moved all printing to one
-        printer (a Bambu A1), which made the final iteration accurate.</p>
-      <p>During final integration, we burnt out our second motor driver. We rewired the spool motor
-        and electromagnet to physical switches and kept the stepper on the phone app. That turned out
-        to save the demo: the venue Wi-Fi was unreliable, and the switches kept the crane working for
-        everyone who came by.</p></div>
+    <div class="cs-ch-b"><p>We went through <strong>three iterations</strong>. The slewing connector didn&rsquo;t fit because the motor shaft was thicker than the spec sheet said, and a few final parts broke from print failures. We added tolerance to every press-fit part and moved all printing to one printer (a Bambu A1), and the final version came out accurate.</p>
+      <p>During final integration we burnt out our second motor driver. So we rewired the spool motor and electromagnet to physical switches and kept the stepper on the phone app. That ended up saving the demo, because the Wi-Fi at the venue was bad and the switches kept the crane working for everyone who came by.</p></div>
   </section>
 
   <section class="cs-media">

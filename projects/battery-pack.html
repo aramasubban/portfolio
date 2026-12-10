@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=7">
+<link rel="stylesheet" href="../styles.css?v=9">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -50,7 +50,7 @@
   <div class="cs-bar"><a href="../index.html#work">← All work</a><span class="ix">02 / 07</span></div>
   <h1 class="cs-title">Purdue Electric Racing</h1>
   <div class="cs-intro">
-    <p class="cs-lede">Two and a half years on Purdue Electric Racing&rsquo;s battery team: first as a Senior Member, then as Battery Senior Advisor. More energy in less space, cooler cells, and a pack that passed tech inspection without a single leak.</p>
+    <p class="cs-lede">I was on Purdue Electric Racing&rsquo;s battery team for two and a half years, first as a Senior Member and then as Battery Senior Advisor. I worked on fitting more energy into less space, keeping the cells cool, and a pack that passed tech with no leaks.</p>
     <dl class="cs-spec"><div><dt>Role</dt><dd>Senior Member &rarr; Battery Senior Advisor</dd></div><div><dt>When</dt><dd>Aug 2023 — Jan 2026</dd></div><div><dt>Owned</dt><dd>Module architecture, thermal interface, cooling validation, enclosure</dd></div><div><dt>Tools</dt><dd>SolidWorks, Simscape, tolerance analysis, Arduino, CFD</dd></div></dl>
   </div>
     <div class="cs-row cs-hero">
@@ -65,23 +65,14 @@
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>01</span><h2>The challenge</h2></div>
-    <div class="cs-ch-b"><p>A Formula SAE battery pack has to hold as much energy as possible, stay cool while the
-        car is being pushed hard, and pass a strict tech inspection before it&rsquo;s allowed on
-        track. Every millimeter, gram and degree counts.</p>
-      <p>I owned the battery module&rsquo;s design end to end: the architecture,
-        the busbars, the thermal interface, and making sure it met the rules and could actually be
-        built by the team.</p></div>
+    <div class="cs-ch-b"><p>An FSAE battery pack needs to hold as much energy as it can, stay cool when the car is pushed hard, and pass a strict tech inspection before the car is allowed to run.</p>
+      <p>I owned the module design end to end. That meant the architecture, busbars and thermal interface, plus making sure it met the rules and that the team could actually build it.</p></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>02</span><h2>Module architecture</h2></div>
-    <div class="cs-ch-b"><p>I led the redesign of the battery module to make it stronger and lighter per kilowatt-hour.
-        The key move was rerouting inertial loads around the cell cans instead of through them, and I
-        verified the new architecture against the FSAE rules with hand calculations before anything was
-        built. The result was a <strong>30% increase in specific energy</strong>, measured in Wh/kg.</p>
-      <p>Inside the module, I made the busbars slimmer, sized from current and resistivity calculations,
-        and opened up the terminal busbar&rsquo;s bend radius to cut vertical height. I also staggered
-        the busbar layout so wire bonding was easier and the thermistor data more reliable.</p></div>
+    <div class="cs-ch-b"><p>I led the module redesign to make it stronger and lighter per kWh. The main change was routing inertial loads around the cell cans instead of through them. I checked the new design against the FSAE rules with hand calcs before we built anything, and it ended up with <strong>30% more specific energy</strong> (Wh/kg).</p>
+      <p>I also made the busbars slimmer, sizing them from current and resistivity calcs, and opened up the terminal busbar&rsquo;s bend radius to save height. Staggering the busbar layout made wire bonding easier and the thermistor data more reliable.</p></div>
   </section>
 
   <section class="cs-media">
@@ -97,25 +88,15 @@
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>03</span><h2>Thermal interface &amp; cooling</h2></div>
-    <div class="cs-ch-b"><p>The cells can&rsquo;t touch the cooling plate directly, so I designed a thermal interface and
-        spacer system that handles cooling, electrical isolation and assembly fit at once. I used
-        tolerance analysis and material selection to control how much the thermal pads compress,
-        and picked the TIM thickness from a thermal conductivity analysis. That system improved
-        battery performance by <strong>10%</strong>.</p>
-      <p>I then integrated the cooling plates as structural walls of the pack instead of separate
-        parts. That cut cooling-system weight by <strong>11%</strong> and the pack&rsquo;s width by
-        <strong>1.075 inches</strong>, with FR4 barriers keeping the cells aligned and electrically
-        insulated through assembly.</p></div>
+    <div class="cs-ch-b"><p>The cells can&rsquo;t touch the cooling plate directly, so I designed a thermal interface and spacer system that handles cooling, electrical isolation and assembly fit. I used tolerance analysis and material selection to control how much the thermal pads compress, and picked the TIM thickness from a thermal conductivity analysis. It improved battery performance by <strong>10%</strong>.</p>
+      <p>Then I made the cooling plates into structural walls of the pack instead of separate parts. That cut cooling system weight by <strong>11%</strong> and pack width by <strong>1.075 inches</strong>. FR4 barriers keep the cells aligned and insulated during assembly.</p></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>04</span><h2>Validation</h2></div>
     <div class="cs-ch-b"><p>Before building anything, I modeled the pack in Simscape to see state of charge, heat
         generation and cell temperatures under load.</p>
-      <p>To check the real hardware, I built a cooling-plate validation rig that tests thermal
-        performance under representative cell compression, with Arduino logging of temperature and
-        coolant flow. I validated <strong>three plate designs</strong>, and all of them landed within
-        <strong>1.2 &deg;C</strong> of the CFD predictions.</p></div>
+      <p>For the real hardware, I built a cooling plate test rig that checks thermal performance with realistic cell compression, with an Arduino logging temperature and coolant flow. I tested <strong>three plate designs</strong> and all of them came within <strong>1.2&nbsp;&deg;C</strong> of the CFD.</p></div>
   </section>
 
   <section class="cs-band">
@@ -126,8 +107,7 @@
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>05</span><h2>Enclosure &amp; tech</h2></div>
-    <div class="cs-ch-b"><p>I designed the waterproof enclosure that sealed the pack. It passed technical inspection
-        with no leaks, which cleared the car to run and contributed to the team&rsquo;s top-10 finish.</p></div>
+    <div class="cs-ch-b"><p>I designed the waterproof enclosure for the pack. It passed tech with no leaks, so the car was cleared to run, and we finished top 10.</p></div>
   </section>
 
   <section class="cs-media">

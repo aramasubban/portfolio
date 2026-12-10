@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=7">
+<link rel="stylesheet" href="../styles.css?v=9">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -50,71 +50,45 @@
   <div class="cs-bar"><a href="../index.html#work">← All work</a><span class="ix">04 / 07</span></div>
   <h1 class="cs-title">Orchard Laser Robot</h1>
   <div class="cs-intro">
-    <p class="cs-lede">A quadruped-mounted arm and perception pipeline for targeted laser treatment in orchards, built at Purdue MARS Lab.</p>
+    <p class="cs-lede">A robot arm on a quadruped that uses vision to find diseased leaves in orchards and treat them with a laser. I work on it at Purdue&rsquo;s MARS Lab.</p>
     <dl class="cs-spec"><div><dt>Role</dt><dd>Undergraduate Researcher, Purdue MARS Lab</dd></div><div><dt>Funding</dt><dd>NSF-funded project</dd></div><div><dt>When</dt><dd>Aug 2026 — Present</dd></div><div><dt>Focus</dt><dd>End effector design &amp; arm sequencing</dd></div><div><dt>Stack</dt><dd>Unitree Go2 EDU, SAM / DINO, servo linkage</dd></div></dl>
   </div>
 
-  <div class="cs-dark">
-    <span class="stripe top" aria-hidden="true"></span>
-    <svg class="wip-svg" viewBox="0 0 320 240" fill="none" aria-hidden="true">
-      <g class="a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="60" y="140" width="60" height="30" rx="4"/>
-        <path d="M65 170 L50 200 M115 170 L100 200 M65 170 L80 200 M115 170 L96 200"/>
-        <path d="M110 145 L160 100 L182 100"/>
-        <circle cx="188" cy="100" r="6"/>
-      </g>
-      <g class="b" stroke-width="1.6" stroke-linecap="round">
-        <path d="M220 205 Q216 150 236 108"/>
-        <ellipse cx="238" cy="100" rx="16" ry="9" transform="rotate(-30 238 100)"/>
-        <ellipse cx="256" cy="120" rx="14" ry="8" transform="rotate(20 256 120)"/>
-        <ellipse cx="252" cy="150" rx="13" ry="7" transform="rotate(-10 252 150)"/>
-      </g>
-      <g class="dim" stroke-width="1" stroke-dasharray="3 3">
-        <polygon points="222,84 256,92 262,116 236,124"/>
-      </g>
-      <g class="dim" stroke-width="1">
-        <circle cx="238" cy="100" r="14"/>
-        <path d="M238 90 v6 M238 104 v6 M228 100 h6 M242 100 h6"/>
-      </g>
-    </svg>
-    <div>
-      <div class="k"><span class="dot"></span>Status: active build</div>
-      <h2>Work in<br><em>progress.</em></h2>
-      <p>We just switched the end effector from a sprayer to a laser. Photos and results go
-        up here once it&rsquo;s running.</p>
-    </div>
-    <span class="stripe bottom" aria-hidden="true"></span>
+  <div class="cs-row cs-hero">
+    <figure style="--ar:0.75"><a class="ph" href="../assets/images/orchard/end-effector-arm.jpg"><img src="../assets/images/orchard/end-effector-arm.jpg" alt="3D-printed yellow and green end effector mounted on the robot arm's wrist"></a><figcaption><b>Fig. 1</b> The end effector mounted on the arm.</figcaption></figure>
+    <figure style="--ar:1.778"><div class="ph"><video src="../assets/images/orchard/gripper-cut.mp4" poster="../assets/images/orchard/gripper-cut-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The servo-driven gripper/cutter prototype gripping and cutting a branch on a plant test rig"></video><span class="vid-tag">Video</span></div><figcaption><b>Fig. 2</b> The gripper/cutter grabbing and cutting a branch on our test plant.</figcaption></figure>
   </div>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>01</span><h2>Problem</h2></div>
-    <div class="cs-ch-b"><p>Orchard treatment is usually blanket spraying: every plant gets chemical whether it needs
-        it or not, which wastes material and increases exposure for everything nearby.</p></div>
+    <div class="cs-ch-b"><p>Orchards usually get sprayed everywhere. Every plant gets chemicals whether it needs them or not, which wastes a lot and exposes everything nearby.</p></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>02</span><h2>Approach</h2></div>
-    <div class="cs-ch-b"><p>A robotic arm carried by a Unitree quadruped, paired with a perception pipeline built on
-        DINO and SAM to detect and segment diseased foliage in the camera feed. The segmentation
-        output becomes targets the arm controller can aim at.</p>
-      <p>The project started with a precision sprayer on the end of the arm; we've since shifted
-        the scope to a laser end effector, which treats only the flagged regions and removes
-        chemicals from the process entirely.</p></div>
+    <div class="cs-ch-b"><p>We put a robot arm on a Unitree quadruped and use DINO and SAM to find and segment diseased leaves in the camera feed. Those segments become targets for the arm to aim at.</p>
+      <p>We started with a precision sprayer on the end of the arm but switched to a laser. It only treats the spots that get flagged, and there are no chemicals at all.</p></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>03</span><h2>My part</h2></div>
-    <div class="cs-ch-b"><p>I developed an automated gripper and cutter that holds the fruit while the stem is cut,
-        driven by a custom servo linkage so the apple doesn&rsquo;t drop.</p>
-      <p>I then integrated grasping, laser exposure and stem cutting into one coordinated
-        operating sequence on the robot arm, and worked with a software teammate to trigger each
-        cut from the SAM/DINO outputs running on the Unitree Go2 EDU.</p></div>
+    <div class="cs-ch-b"><p>I built an automated gripper and cutter that holds the fruit while it cuts the stem, so the apple doesn&rsquo;t drop. It runs on a custom servo linkage (Figs. 2 and 3).</p>
+      <p>Then I put the grasp, laser and cut into one sequence on the arm, and worked with a software teammate so each cut gets triggered from the SAM/DINO outputs running on the Go2 EDU.</p></div>
+  </section>
+
+  <section class="cs-media">
+    <div class="cs-media-h"><h2>Gripper/cutter</h2><span>Early prototype</span></div>
+    <div class="cs-feature">
+      <figure style="--ar:1.5"><a class="ph" href="../assets/images/orchard/gripper-prototype.jpg"><img src="../assets/images/orchard/gripper-prototype.jpg" alt="Orange 3D-printed servo-driven gripper and cutter prototype held up next to a plant test rig" loading="lazy"></a><figcaption><b>Fig. 3</b> Early prototype. One servo linkage closes the jaw and the blade.</figcaption></figure>
+      <div class="cs-feature-b">
+        <dl class="cs-spec"><div><dt>Drive</dt><dd>Custom servo linkage</dd></div><div><dt>Job</dt><dd>Grip the fruit, then cut the stem</dd></div><div><dt>Sequence</dt><dd>Grasp, laser, cut, triggered by SAM/DINO</dd></div></dl>
+      </div>
+    </div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>04</span><h2>Where it stands</h2></div>
-    <div class="cs-ch-b"><p>Scope recently shifted from spraying to laser treatment. Integrating the laser end
-        effector is the current milestone.</p>
+    <div class="cs-ch-b"><p>We just switched from spraying to the laser. Right now we&rsquo;re working on getting the laser end effector integrated.</p>
       <span class="pill">In progress</span></div>
   </section>
 

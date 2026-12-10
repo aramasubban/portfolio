@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=7">
+<link rel="stylesheet" href="../styles.css?v=9">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -50,65 +50,99 @@
   <div class="cs-bar"><a href="../index.html#work">← All work</a><span class="ix">03 / 07</span></div>
   <h1 class="cs-title">Humanoid Robot Club</h1>
   <div class="cs-intro">
-    <p class="cs-lede">Leading the quadruped project at Purdue&rsquo;s Humanoid Robot Club: a team-built robot dog, from leg concepts to simulation.</p>
-    <dl class="cs-spec"><div><dt>Role</dt><dd>Quadruped Project Lead</dd></div><div><dt>When</dt><dd>Aug 2026 — Present</dd></div><div><dt>Owned</dt><dd>Mechanical design, motor selection, assembly, team coordination</dd></div><div><dt>Sim</dt><dd>MuJoCo, ROS / Gazebo</dd></div><div><dt>Status</dt><dd>Prototype walking; successor in design</dd></div></dl>
+    <p class="cs-lede">I lead the quadruped project at Purdue&rsquo;s Humanoid Robot Club. It&rsquo;s a robot dog the whole team is building together.</p>
+    <dl class="cs-spec"><div><dt>Role</dt><dd>Quadruped Project Lead</dd></div><div><dt>When</dt><dd>Aug 2026 — Present</dd></div><div><dt>Owned</dt><dd>Mechanical design, motor selection, assembly, team coordination</dd></div><div><dt>Sim</dt><dd>MuJoCo, ROS / Gazebo</dd></div><div><dt>Status</dt><dd>V1 walking; V2 jumping in simulation</dd></div></dl>
   </div>
     <div class="cs-row cs-hero">
-      <figure style="--ar:0.75"><a class="ph" href="../assets/images/quadruped/quadruped-built.jpg"><img src="../assets/images/quadruped/quadruped-built.jpg" alt="Assembled 3D-printed quadruped robot in orange and blue with spring-loaded legs"></a><figcaption><b>Fig. 1</b> The first prototype. It walks unsupported and crouches while carrying an onboard NUC.</figcaption></figure>
-      <figure style="--ar:1.641"><div class="ph"><video src="../assets/images/quadruped/mujoco-sim.mp4" poster="../assets/images/quadruped/mujoco-sim-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="MuJoCo simulation of a single spring-assisted quadruped leg"></video><span class="vid-tag">Video</span></div><figcaption><b>Fig. 2</b> Leg assembly in MuJoCo.</figcaption></figure>
+      <figure style="--ar:0.75"><a class="ph" href="../assets/images/quadruped/quadruped-built.jpg"><img src="../assets/images/quadruped/quadruped-built.jpg" alt="Assembled 3D-printed quadruped robot in orange and blue with spring-loaded legs"></a><figcaption><b>Fig. 1</b> V1, our first prototype. It walks on its own and can crouch with a NUC on board.</figcaption></figure>
+      <figure style="--ar:1.333"><div class="ph"><video src="../assets/images/quadruped/v1-walking.mp4" poster="../assets/images/quadruped/v1-walking-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The V1 quadruped prototype walking across a lab table"></video><span class="vid-tag">Video</span></div><figcaption><b>Fig. 2</b> V1 walking in the lab.</figcaption></figure>
     </div>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>01</span><h2>The project</h2></div>
-    <div class="cs-ch-b"><p>The quadruped is a team build inside Purdue's Humanoid Robot Club. The design, CAD
-        and simulation work on this page is a collective effort &mdash; everyone on the project
-        has worked to get the design and simulation off the ground.</p></div>
+    <div class="cs-ch-b"><p>This is a team build in Purdue&rsquo;s Humanoid Robot Club. The design, CAD and sim work on this page comes from everyone on the project, not just me.</p></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>02</span><h2>My role</h2></div>
-    <div class="cs-ch-b"><p>I lead the project. I manage every subteam &mdash; mechanical, electronics and
-        simulation &mdash; and own the engineering decisions that tie them together, from which
-        leg concepts move forward to how the robot's hardware and software come together.</p>
-      <p>Hands-on, I lead the mechanical design, motor selection and assembly. We use ROS and Gazebo
-        simulation in design reviews and for motor integration, and MuJoCo to compare leg designs.</p></div>
+    <div class="cs-ch-b"><p>I lead the project and manage the mechanical, electronics and simulation subteams. I make the engineering calls that tie them together, like which leg concepts we keep and how the hardware and software fit together.</p>
+      <p>On the hands-on side, I lead mechanical design, motor selection and assembly. We use ROS and Gazebo in design reviews and for motor integration, and MuJoCo to compare leg designs.</p></div>
   </section>
 
   <section class="cs-ch">
-    <div class="cs-ch-h"><span>03</span><h2>The first prototype</h2></div>
-    <div class="cs-ch-b"><p>Our first prototype walks unsupported and can crouch while carrying an onboard NUC, the
-        computer that will eventually run its vision.</p></div>
+    <div class="cs-ch-h"><span>03</span><h2>V1: the first prototype</h2></div>
+    <div class="cs-ch-b"><p>V1 walks on its own (Fig. 2) and can crouch while carrying a NUC, which is the computer
+        that'll run its vision later on.</p></div>
   </section>
 
   <section class="cs-band">
     <div class="k">What&rsquo;s next</div>
-    <p class="note">A successor design built to jump.</p>
-    <div class="cs-nums"><div><b>4&times;</b><span>body height: the successor&rsquo;s jump target</span></div><div><b>2</b><span>leg concepts under test in MuJoCo</span></div><div><b>3</b><span>subteams I manage</span></div></div>
+    <p class="note">V2 is our next robot, and the goal is for it to jump onto a table.</p>
+    <div class="cs-nums"><div><b>3&nbsp;ft</b><span>platform V2 jumps onto from a standstill</span></div><div><b>7&nbsp;kg</b><span>total robot mass</span></div><div><b>360&deg;</b><span>field of view for vision and localization</span></div></div>
   </section>
 
   <section class="cs-ch">
     <div class="cs-ch-h"><span>04</span><h2>The goal</h2></div>
-    <div class="cs-ch-b"><p>The successor robot should see a table or raised platform, judge where it is,
-        and jump onto it: a target of four times its own body height. That means pairing onboard vision with legs that can deliver a huge
-        burst of power and still land cleanly &mdash; a hard problem on both the perception and
-        hardware side. We're testing spring-assisted and linkage-driven legs in MuJoCo to find
-        the design that can make that jump.</p>
+    <div class="cs-ch-b"><p>We want V2 to find a table or platform, figure out where it is, and jump onto it from
+        standing still. The target is a 3&nbsp;ft jump, over and over, on a 7&nbsp;kg robot that's under 1&nbsp;ft tall.</p>
+      <p>It'll have a 360&deg; field of view for computer vision, localization (landmarks and SLAM) and
+        path planning. We're using behavior trees for the planning side.</p>
       <span class="pill">Work in progress</span></div>
   </section>
 
   <section class="cs-media">
-    <div class="cs-media-h"><h2>Leg concepts</h2><span>And the full-body CAD</span></div>
+    <div class="cs-media-h"><h2>V2 in simulation</h2><span>MuJoCo</span></div>
+    <div class="cs-feature">
+      <figure style="--ar:1.333"><div class="ph"><video src="../assets/images/quadruped/v2-jump-sim.mp4" poster="../assets/images/quadruped/v2-jump-sim-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="MuJoCo simulation of the V2 quadruped jumping from the floor onto a 3 ft box"></video><span class="vid-tag">Video</span></div><figcaption><b>Fig. 3</b> V2 jumping onto a 3&nbsp;ft box in MuJoCo.</figcaption></figure>
+      <div class="cs-feature-b">
+        <dl class="cs-spec"><div><dt>Platform</dt><dd>3 ft (36 in)</dd></div><div><dt>Robot mass</dt><dd>7 kg total</dd></div><div><dt>Sim jump</dt><dd>38&Prime; with springs, 26&Prime; without</dd></div><div><dt>Next</dt><dd>Leg prototype on a test stand, then the jump on hardware</dd></div></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-ch">
+    <div class="cs-ch-h"><span>05</span><h2>V2 design</h2></div>
+    <div class="cs-ch-b"><p>Each leg is a coaxial five-bar linkage run by a GO-M8010-6 motor (23.7&nbsp;Nm peak). Two
+        pairs of springs store energy when the leg winds up. The links are carbon fiber tubes, and the
+        linkage keeps the foot pointing straight down. In sim, the springs take the jump from 26&Prime; to 38&Prime;.</p>
+      <p>For loads we used the worst landing we could think of, a 36&Prime; drop onto a straight leg.
+        That's about 500&nbsp;lbf over roughly 1&nbsp;ms. FEA puts the printed parts at a factor of safety
+        of 1.5 and the carbon fiber tubes above 2. The CAD and FEA below are from the team's V2 work.</p></div>
+  </section>
+
+  <section class="cs-media">
+    <div class="cs-media-h"><h2>V2 CAD and FEA</h2><span>Representative team work</span></div>
     <div class="cs-row">
-      <figure style="--ar:1.213"><a class="ph" href="../assets/images/quadruped/quadruped-iso.png"><img src="../assets/images/quadruped/quadruped-iso.png" alt="Isometric CAD render of the quadruped robot with four linkage legs" loading="lazy"></a><figcaption><b>Fig. 3</b> Full-body CAD.</figcaption></figure>
-      <figure style="--ar:0.875"><a class="ph" href="../assets/images/quadruped/leg-spring.png"><img src="../assets/images/quadruped/leg-spring.png" alt="CAD render of a spring-assisted quadruped leg with a hip motor" loading="lazy"></a><figcaption><b>Fig. 4</b> Concept: spring-assisted leg.</figcaption></figure>
-      <figure style="--ar:0.864"><a class="ph" href="../assets/images/quadruped/leg-linkage.png"><img src="../assets/images/quadruped/leg-linkage.png" alt="CAD render of a linkage-driven quadruped leg with a geared hip actuator" loading="lazy"></a><figcaption><b>Fig. 5</b> Concept: linkage-driven leg.</figcaption></figure>
-      <figure style="--ar:1.383"><a class="ph" href="../assets/images/quadruped/quadruped-side.png"><img src="../assets/images/quadruped/quadruped-side.png" alt="Side-view CAD render of the full quadruped robot" loading="lazy"></a><figcaption><b>Fig. 6</b> Full body, side view.</figcaption></figure>
+      <figure style="--ar:1.541"><a class="ph" href="../assets/images/quadruped/v2-body-iso.jpg"><img src="../assets/images/quadruped/v2-body-iso.jpg" alt="Isometric CAD render of the V2 quadruped body with four red-spring legs" loading="lazy"></a><figcaption><b>Fig. 4</b> V2 full-body CAD.</figcaption></figure>
+      <figure style="--ar:2.171"><a class="ph" href="../assets/images/quadruped/v2-body-top.jpg"><img src="../assets/images/quadruped/v2-body-top.jpg" alt="Top-view CAD render of the V2 quadruped" loading="lazy"></a><figcaption><b>Fig. 5</b> Top view.</figcaption></figure>
+    </div>
+    <div class="cs-row">
+      <figure style="--ar:1.576"><a class="ph" href="../assets/images/quadruped/v2-leg-cad.jpg"><img src="../assets/images/quadruped/v2-leg-cad.jpg" alt="CAD render of a V2 five-bar leg with two pairs of springs and a hip motor" loading="lazy"></a><figcaption><b>Fig. 6</b> Five-bar leg with two pairs of springs.</figcaption></figure>
+      <figure style="--ar:1.18"><a class="ph" href="../assets/images/quadruped/v2-leg-rig.jpg"><img src="../assets/images/quadruped/v2-leg-rig.jpg" alt="CAD render of a V2 leg mounted to a vertical test stand" loading="lazy"></a><figcaption><b>Fig. 7</b> Leg on a vertical test stand.</figcaption></figure>
+      <figure style="--ar:1.59"><a class="ph" href="../assets/images/quadruped/v2-motor-mount.jpg"><img src="../assets/images/quadruped/v2-motor-mount.jpg" alt="Close-up CAD render of the V2 motor mounts and body frame" loading="lazy"></a><figcaption><b>Fig. 8</b> Motor-to-body mounting.</figcaption></figure>
+    </div>
+    <div class="cs-row">
+      <figure style="--ar:1.913"><a class="ph" href="../assets/images/quadruped/v2-fea-crank.jpg"><img src="../assets/images/quadruped/v2-fea-crank.jpg" alt="FEA stress plot of a 3D-printed leg part" loading="lazy"></a><figcaption><b>Fig. 9</b> FEA on a printed leg part for the 36&Prime; drop.</figcaption></figure>
+      <figure style="--ar:2.472"><a class="ph" href="../assets/images/quadruped/v2-fea-link.jpg"><img src="../assets/images/quadruped/v2-fea-link.jpg" alt="FEA stress plot of a link end fitting" loading="lazy"></a><figcaption><b>Fig. 10</b> FEA of a link end fitting.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cs-media">
+    <div class="cs-media-h"><h2>Earlier concepts</h2><span>Leg studies and full-body CAD</span></div>
+    <div class="cs-row">
+      <figure style="--ar:1.213"><a class="ph" href="../assets/images/quadruped/quadruped-iso.png"><img src="../assets/images/quadruped/quadruped-iso.png" alt="Isometric CAD render of the quadruped robot with four linkage legs" loading="lazy"></a><figcaption><b>Fig. 11</b> Full-body CAD.</figcaption></figure>
+      <figure style="--ar:1.383"><a class="ph" href="../assets/images/quadruped/quadruped-side.png"><img src="../assets/images/quadruped/quadruped-side.png" alt="Side-view CAD render of the full quadruped robot" loading="lazy"></a><figcaption><b>Fig. 12</b> Full body, side view.</figcaption></figure>
+    </div>
+    <div class="cs-row">
+      <figure style="--ar:0.875"><a class="ph" href="../assets/images/quadruped/leg-spring.png"><img src="../assets/images/quadruped/leg-spring.png" alt="CAD render of a spring-assisted quadruped leg with a hip motor" loading="lazy"></a><figcaption><b>Fig. 13</b> Concept: spring-assisted leg.</figcaption></figure>
+      <figure style="--ar:0.864"><a class="ph" href="../assets/images/quadruped/leg-linkage.png"><img src="../assets/images/quadruped/leg-linkage.png" alt="CAD render of a linkage-driven quadruped leg with a geared hip actuator" loading="lazy"></a><figcaption><b>Fig. 14</b> Concept: linkage-driven leg.</figcaption></figure>
+      <figure style="--ar:1.641"><div class="ph"><video src="../assets/images/quadruped/mujoco-sim.mp4" poster="../assets/images/quadruped/mujoco-sim-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="MuJoCo simulation of a single spring-assisted quadruped leg"></video><span class="vid-tag">Video</span></div><figcaption><b>Fig. 15</b> Spring-assisted leg tested on its own in MuJoCo.</figcaption></figure>
     </div>
   </section>
 
   <a class="cs-next" href="orchard-robot.html">
     <span><span class="k">Next project</span><span class="t">Orchard Laser Robot <span class="ar">→</span></span></span>
-    <span class="ph empty">Photos coming soon</span>
+    <span class="ph"><img src="../assets/images/orchard/end-effector-arm.jpg" alt="" loading="lazy"></span>
   </a>
 
   <footer id="contact">
